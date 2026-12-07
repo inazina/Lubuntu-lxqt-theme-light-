@@ -1,0 +1,26 @@
+Notification {
+    border: none;
+    background: rgba(255, 255, 255, 95%);
+    border-radius: 12px;
+}
+
+QLabel {
+    color: #242424;
+}
+
+#closeButton {
+    border: none;
+    padding: 2px;
+    qproperty-icon: url(lxqt-notificationd/close.svg);
+}
+
+#closeButton:hover {
+    border: none;
+    padding: 2px;
+    background: #eee8ed;
+    border-radius: 6px;
+}
+
+#appLabel {
+    font-weight: bold;
+}
