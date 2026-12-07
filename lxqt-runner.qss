@@ -1,0 +1,164 @@
+/*
+ * Panel
+ */
+
+#panel {
+    background: rgba(255, 255, 255, 95%);
+    border-radius: 12px;
+}
+
+/*
+ * Buttons
+ */
+
+QToolButton::menu-indicator {
+   image: none;
+}
+
+#closeButton {
+    qproperty-icon: url(lxqt-runner/close.svg);
+    margin: 2px;
+}
+#closeButton:hover {
+   border: none;
+   border-radius: 8px;
+   background: #eee8ed;
+}
+#closeButton:pressed {
+   border: none;
+   border-radius: 8px;
+   background: #e3d9e2;
+}
+#actionButton {
+    qproperty-icon: url(lxqt-runner/down-arrow.svg);
+    margin: 2px;
+}
+#actionButton:hover {
+   border: none;
+   border-radius: 8px;
+   background: #eee8ed;
+}
+#actionButton:pressed {
+   border: none;
+   border-radius: 8px;
+   background: #e3d9e2;
+}
+
+/*
+ * Search line-edit
+ */
+
+QLineEdit {
+    background: rgba(255, 255, 255, 98%);
+    border: 1px solid #c8c8c8;
+    border-radius: 12px;
+    padding: 8px;
+    margin: 4px;
+    color: #242424;
+    selection-background-color: #E95420;
+}
+
+/*
+ * Search results list
+ */
+
+#commandList {
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 95%);
+    alternate-background-color: transparent;
+    color: #242424;
+}
+
+#commandList::item {
+    background: transparent;
+    color: #242424;
+}
+
+#commandList::item:selected {
+    border-radius: 12px;
+    background: #eee8ed;
+    color: #242424;
+}
+
+#commandList::item::hover {
+    border-radius: 12px;
+    background: #f3eff2;
+    color: #242424;
+}
+
+/*
+ * Menu
+ */
+
+QMenu {
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid #d8d8d8;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 98%);
+    /*qproperty-icon: url(mainmenu.svg);*/
+    color: #242424;
+}
+
+QMenu::icon {
+    background-color: transparent;
+    border: none;
+}
+
+QMenu QToolButton {
+    background-color: transparent;
+    border-radius: 12px;
+    padding: 5px;
+    border: none;
+    color: #242424;
+    font: bold italic;
+}
+
+QMenu::item {
+    border: 20px solid transparent;
+    border-radius: 12px;
+    border-top-width: 5px;
+    border-bottom-width: 5px;
+    border-right-width: 20px;
+    padding: 6px 40px 6px 40px;
+    background: transparent;
+    color: #242424;
+}
+
+QMenu::item:selected {
+    border: 20px solid transparent;
+    border-radius: 12px;
+    border-top: 5px;
+    border-bottom: 5px;
+    border-right: 20px;
+    border-left: 20px;
+    background: #eee8ed;
+    color: #242424;
+}
+
+QMenu::item:selected:disabled {
+    background-color: palette(text);
+    border-radius: 12px;
+}
+
+QMenu::item:disabled {
+    color: #777777;
+    border-radius: 12px;
+}
+
+QMenu::right-arrow {
+    image: url(arrow-right.svg);
+}
+
+QMenu::indicator {
+    width: 13px;
+    height: 13px;
+}
+
+QMenu::indicator:non-exclusive:unchecked {
+    image: url(unchecked.svg);
+}
+
+QMenu::indicator:non-exclusive:checked {
+    image: url(checked.svg);
+}
